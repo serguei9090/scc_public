@@ -1,0 +1,19 @@
+# Ignore workspace layouts & cache
+.obsidian/workspace.json
+.obsidian/appearance.json
+.obsidian/app.json
+.obsidian/cache/
+
+# Ignore Git plugin cache
+.obsidian/plugins/obsidian-git/data.json
+
+# Ignore temp/trash files
+.trash/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Ignore node_modules if you ever use plugins locally
+.obsidian/plugins/*/node_modules/
+.obsidian/plugins/*/dist/
+.obsidian/plugins/*/.cache/
